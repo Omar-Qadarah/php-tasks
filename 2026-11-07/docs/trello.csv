@@ -1,9 +1,0 @@
-List,Card,Acceptance criteria
-Done,Accounts and access,Register and sign in then verify customer requests to admin return 403
-Done,Product catalog,Search titles and filter by category from a phone
-Done,Media management,Upload valid images and reject invalid files and oversized uploads
-Done,Cart,Add products and change quantities and remove items
-Done,COD checkout,Save pending unpaid orders and reduce stock inside a transaction
-Done,Fulfillment,Inspect receipt lines and mark delivered orders paid
-Done,Reporting,Count customers and products and orders and calculate collected revenue
-Ready for review,Delivery package,Review schema and presentation and publish approved work
